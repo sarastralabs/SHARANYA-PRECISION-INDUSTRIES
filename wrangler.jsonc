@@ -1,0 +1,9 @@
+{
+  // Cloudflare deploy config. Deploy with:  npx wrangler deploy
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sharanya-precision-industries",
+  "compatibility_date": "2026-11-29",
+  "assets": {
+    "directory": "."
+  }
+}
