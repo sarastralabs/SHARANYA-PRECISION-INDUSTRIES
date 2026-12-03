@@ -23,7 +23,13 @@ python serve.py        # http://localhost:5510
 
 ## Deploy
 
-Upload the folder as-is to any static host (GitHub Pages, Netlify, Vercel, cPanel). The entry point is `index.html`.
+Live at https://sharanyaindustries.sarastralabs.com (Cloudflare, configured in `wrangler.jsonc`).
+
+```bash
+npx wrangler deploy
+```
+
+The folder also works as-is on any static host. The entry point is `index.html`.
 
 ## Notes
 
