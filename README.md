@@ -1,6 +1,6 @@
 # Sharanya Precision Industries — Website
 
-Company website for Sharanya Precision Industries, Heggenahalli, Bangalore: ISO 9001:2015 certified manufacturer of gear blanks, forging components and CNC precision turned components.
+Company website for Sharanya Precision Industries, Hegganahalli, Bangalore: ISO 9001:2015 certified manufacturer of gear blanks, forging components and CNC precision turned components.
 
 It is a static site with no build step and no dependencies: plain HTML, CSS and JavaScript.
 
@@ -10,7 +10,7 @@ It is a static site with no build step and no dependencies: plain HTML, CSS and 
 index.html        Page content
 styles.css        Design, responsive layout and animations
 script.js         Blueprint drawing, scroll animations, gallery, lightbox, quote form
-assets/logo.png   MA logo
+assets/logo.webp  MA logo
 assets/img/       Factory, machine and product photos + ISO certificate
 serve.py          Local preview server (no caching)
 ```
