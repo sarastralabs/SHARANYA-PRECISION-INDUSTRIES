@@ -202,9 +202,6 @@
   }
   if (ANIM) document.querySelectorAll(".hero__title, .h2").forEach(splitWords);
 
-  /* Testimonials: visible in local preview only until confirmed */
-  if (["localhost", "127.0.0.1"].includes(location.hostname)) document.getElementById("testimonials")?.removeAttribute("hidden");
-
   /* ---------- Testimonials: looping scroll ---------- */
   const quotes = document.getElementById("testimonials");
   if (ANIM && quotes) {
