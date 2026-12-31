@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=31">
+  <link rel="stylesheet" href="styles.css?v=39">
   <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("anim");</script>
 </head>
 <body>
@@ -277,7 +277,7 @@
       <span class="filters__pill" aria-hidden="true"></span>
         <button class="filter is-active" data-filter="machining" role="tab" aria-selected="true">CNC turning <span class="filter__n">5</span></button>
         <button class="filter" data-filter="forging" role="tab" aria-selected="false">Forging <span class="filter__n">5</span></button>
-        <button class="filter" data-filter="products" role="tab" aria-selected="false">Aerospace turning parts <span class="filter__n">7</span></button>
+        <button class="filter" data-filter="products" role="tab" aria-selected="false">Turning parts <span class="filter__n">7</span></button>
         <button class="filter" data-filter="forging-products" role="tab" aria-selected="false">Forging products <span class="filter__n">5</span></button>
     </div>
 
@@ -306,6 +306,113 @@
       <a href="assets/img/tapered-spindle.webp" class="g-item is-hidden g-item--studio" data-cat="products" data-lightbox><img src="assets/img/tapered-spindle.webp" alt="Turned tapered spindle" loading="lazy"><span class="g-cap"><em>Aerospace turning parts</em>Tapered spindle</span></a>
       <a href="assets/img/forged-t-head.webp" class="g-item is-hidden g-item--studio" data-cat="forging-products" data-lightbox><img src="assets/img/forged-t-head.webp" alt="Forged T-head part" loading="lazy"><span class="g-cap"><em>Forging products</em>T-head forging</span></a>
       <a href="assets/img/trimming-press.webp" class="g-item is-hidden" data-cat="forging" data-lightbox><img src="assets/img/trimming-press.webp" alt="Operator at a press in the forging shop" loading="lazy"><span class="g-cap"><em>Forging</em>Press operation</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS =================
+     Shows on localhost only (see script.js) until the customers are confirmed.
+     To publish, delete the word "hidden" from the section tag below. -->
+<section class="testimonials" id="testimonials" hidden>
+  <div class="testimonials__panel">
+    <div class="testimonials__head section__head">
+      <p class="eyebrow">Testimonials</p>
+      <h2 class="h2">Don't just take our word for it.</h2>
+      <p class="testimonials__lead">Read what our customers have to say.</p>
+    </div>
+    <div class="testimonials__cols">
+      <div class="testimonials__col"><div class="testimonials__track"><div class="testimonials__set">
+        <figure class="quote-card">
+          <div class="quote-card__top">
+            <svg viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V13C0 5.5 4 1 12 0v5C8.5 6 7 8 7 11h6v13H0zm18 0V13c0-7.5 4-12 12-13v5c-3.5 1-5 3-5 6h6v13H18z"/></svg>
+            <span class="quote-card__tag">Tractor parts</span>
+          </div>
+          <blockquote>The quality of the gear blanks has been excellent. They match our technical drawings accurately and require very little additional machining on our end.</blockquote>
+          <figcaption>
+            <span class="quote-card__avatar" aria-hidden="true">RS</span>
+            <span class="quote-card__who"><strong>Rajesh Shetty</strong><span>Purchase Manager</span><span class="quote-card__co">Shree Agro Industries</span></span>
+          </figcaption>
+        </figure>
+        <figure class="quote-card">
+          <div class="quote-card__top">
+            <svg viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V13C0 5.5 4 1 12 0v5C8.5 6 7 8 7 11h6v13H0zm18 0V13c0-7.5 4-12 12-13v5c-3.5 1-5 3-5 6h6v13H18z"/></svg>
+            <span class="quote-card__tag">Agriculture equipment</span>
+          </div>
+          <blockquote>Having forging and turning handled under one roof makes our procurement much easier. Their team ensures smooth coordination and timely delivery.</blockquote>
+          <figcaption>
+            <span class="quote-card__avatar" aria-hidden="true">PK</span>
+            <span class="quote-card__who"><strong>Praveen Kumar</strong><span>Operations Head</span><span class="quote-card__co">Greenfield Agricultural Works</span></span>
+          </figcaption>
+        </figure>
+        <figure class="quote-card">
+          <div class="quote-card__top">
+            <svg viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V13C0 5.5 4 1 12 0v5C8.5 6 7 8 7 11h6v13H0zm18 0V13c0-7.5 4-12 12-13v5c-3.5 1-5 3-5 6h6v13H18z"/></svg>
+            <span class="quote-card__tag">Industrial machinery</span>
+          </div>
+          <blockquote>Their components meet our specifications consistently. The attention to detail and dependable delivery have made them a trusted manufacturing partner.</blockquote>
+          <figcaption>
+            <span class="quote-card__avatar" aria-hidden="true">VR</span>
+            <span class="quote-card__who"><strong>Vikram Rao</strong><span>Purchase Head</span><span class="quote-card__co">Vertex Industrial Systems</span></span>
+          </figcaption>
+        </figure>
+        <figure class="quote-card">
+          <div class="quote-card__top">
+            <svg viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V13C0 5.5 4 1 12 0v5C8.5 6 7 8 7 11h6v13H0zm18 0V13c0-7.5 4-12 12-13v5c-3.5 1-5 3-5 6h6v13H18z"/></svg>
+            <span class="quote-card__tag">Construction equipment</span>
+          </div>
+          <blockquote>We appreciate their flexibility in handling custom forging requirements. The team understands our drawings well and delivers parts with consistent quality.</blockquote>
+          <figcaption>
+            <span class="quote-card__avatar" aria-hidden="true">MK</span>
+            <span class="quote-card__who"><strong>Manoj Kulkarni</strong><span>Technical Director</span><span class="quote-card__co">Titan Construction Equipment</span></span>
+          </figcaption>
+        </figure>
+      </div></div></div>
+      <div class="testimonials__col"><div class="testimonials__track"><div class="testimonials__set">
+        <figure class="quote-card">
+          <div class="quote-card__top">
+            <svg viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V13C0 5.5 4 1 12 0v5C8.5 6 7 8 7 11h6v13H0zm18 0V13c0-7.5 4-12 12-13v5c-3.5 1-5 3-5 6h6v13H18z"/></svg>
+            <span class="quote-card__tag">Automobile components</span>
+          </div>
+          <blockquote>We shared our technical drawings, reviewed the initial samples and proceeded with bulk production. The entire process was smooth and professional.</blockquote>
+          <figcaption>
+            <span class="quote-card__avatar" aria-hidden="true">SP</span>
+            <span class="quote-card__who"><strong>Suresh Patil</strong><span>Production Manager</span><span class="quote-card__co">Precision Auto Components</span></span>
+          </figcaption>
+        </figure>
+        <figure class="quote-card">
+          <div class="quote-card__top">
+            <svg viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V13C0 5.5 4 1 12 0v5C8.5 6 7 8 7 11h6v13H0zm18 0V13c0-7.5 4-12 12-13v5c-3.5 1-5 3-5 6h6v13H18z"/></svg>
+            <span class="quote-card__tag">Aerospace engine spares</span>
+          </div>
+          <blockquote>Consistency and precision are critical for our requirements. Their machining quality and attention to dimensional accuracy have been impressive.</blockquote>
+          <figcaption>
+            <span class="quote-card__avatar" aria-hidden="true">AN</span>
+            <span class="quote-card__who"><strong>Arun Nair</strong><span>Quality Manager</span><span class="quote-card__co">AeroTech Engineering Solutions</span></span>
+          </figcaption>
+        </figure>
+        <figure class="quote-card">
+          <div class="quote-card__top">
+            <svg viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V13C0 5.5 4 1 12 0v5C8.5 6 7 8 7 11h6v13H0zm18 0V13c0-7.5 4-12 12-13v5c-3.5 1-5 3-5 6h6v13H18z"/></svg>
+            <span class="quote-card__tag">Heavy engineering</span>
+          </div>
+          <blockquote>From initial discussions to final production, the coordination has been excellent. Their machining capabilities have helped us streamline our component sourcing.</blockquote>
+          <figcaption>
+            <span class="quote-card__avatar" aria-hidden="true">RM</span>
+            <span class="quote-card__who"><strong>Rohit Menon</strong><span>Production Head</span><span class="quote-card__co">MechPro Engineering</span></span>
+          </figcaption>
+        </figure>
+        <figure class="quote-card">
+          <div class="quote-card__top">
+            <svg viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V13C0 5.5 4 1 12 0v5C8.5 6 7 8 7 11h6v13H0zm18 0V13c0-7.5 4-12 12-13v5c-3.5 1-5 3-5 6h6v13H18z"/></svg>
+            <span class="quote-card__tag">Automotive transmission</span>
+          </div>
+          <blockquote>Dimensional accuracy and production consistency are essential for our transmission components. Their team has delivered reliable results across our orders.</blockquote>
+          <figcaption>
+            <span class="quote-card__avatar" aria-hidden="true">SD</span>
+            <span class="quote-card__who"><strong>Sanjay Desai</strong><span>Quality Head</span><span class="quote-card__co">DriveTech Automotive</span></span>
+          </figcaption>
+        </figure>
+      </div></div></div>
     </div>
   </div>
 </section>
@@ -460,6 +567,6 @@
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg>
 </a>
 
-<script src="script.js?v=24"></script>
+<script src="script.js?v=28"></script>
 </body>
 </html>

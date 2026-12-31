@@ -202,6 +202,20 @@
   }
   if (ANIM) document.querySelectorAll(".hero__title, .h2").forEach(splitWords);
 
+  /* Testimonials: visible in local preview only until confirmed */
+  if (["localhost", "127.0.0.1"].includes(location.hostname)) document.getElementById("testimonials")?.removeAttribute("hidden");
+
+  /* ---------- Testimonials: looping scroll ---------- */
+  const quotes = document.getElementById("testimonials");
+  if (ANIM && quotes) {
+    quotes.querySelectorAll(".testimonials__set").forEach(set => {
+      const copy = set.cloneNode(true);
+      copy.setAttribute("aria-hidden", "true");
+      set.after(copy);
+    });
+    quotes.classList.add("is-scrolling");
+  }
+
   /* ---------- Scroll reveal (with stagger) ---------- */
   const revealEls = document.querySelectorAll([
     ".section__head", ".about__grid > *", ".since", ".quality__grid > div:last-child", ".faq__grid > div:first-child",
